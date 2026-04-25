@@ -403,7 +403,7 @@ with DAG(
         python_callable=send_slack_notification,
         op_kwargs={
             "message": "Twitter pipeline FAILED: Check Airflow task logs.",
-            "webhook_url": "SLACK_WEBHOOK_URL_PLACEHOLDER",
+            "webhook_url": SLACK_WEBHOOK_URL,
         },
         trigger_rule=TriggerRule.ONE_FAILED,
     )
